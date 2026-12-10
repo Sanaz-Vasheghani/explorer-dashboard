@@ -1,4 +1,5 @@
 # Automotive Yield Management & Pricing Analytics Dashboard
+[![Live Dashboard](https://img.shields.io/badge/Streamlit-Live%20Dashboard-FF4B4B?logo=streamlit&logoColor=white)](https://sanaz-vasheghani-explorer-dashboard.streamlit.app/)
 
 An interactive, AI-enhanced Streamlit dashboard designed to support automotive pricing strategies, sales performance evaluation, competitive market analysis, and data-driven business decisions.
 
