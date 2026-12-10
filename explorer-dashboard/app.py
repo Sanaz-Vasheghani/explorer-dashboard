@@ -99,8 +99,8 @@ st.title("Automotive Yield Management & Pricing Analytics Dashboard")
 st.caption("Price elasticity and 2026 sales program assessment · Monthly ATP and volume, "
            "January 2024 to September 2025")
 
-tabs = st.tabs(["📊 Dataset", "📐 Price Elasticity", "🎯 Program A", "💳 Program B",
-                "⚖️ Program Comparison", "🧭 Segmentation", "💡 Insights", "ℹ️ About"])
+tabs = st.tabs(["📊 Dataset", "📐 Price Elasticity", "🎯 Sales Strategy A", "💳 Sales Strategy B",
+                "⚖️ Strategy Comparison", "🧭 Segmentation", "💡 Insights", "ℹ️ About"])
 
 
 # ---------------------------------------------------------------- chart builders
@@ -478,7 +478,7 @@ how conclusions move across the -3 to -5 range; the program verdicts do not chan
 
 # ================================================================ TAB 3 PROGRAM A
 with tabs[2]:
-    st.subheader('Program A: "From America For America" employee pricing (Q2 2025)')
+    st.subheader('Program A: "Sales Strategy A: Employee Pricing Analysis" employee pricing (Q2 2025)')
     c = st.columns(4)
     c[0].metric("Volume vs Q1 2025", f"{A['dv_simple']:+.1f}%")
     c[1].metric("ATP vs Q1 2025", f"{A['dp_simple']:+.1f}%")
@@ -595,7 +595,7 @@ percent) rules out seasonality as the explanation.
 
 # ================================================================ TAB 4 PROGRAM B
 with tabs[3]:
-    st.subheader("Program B: low APR and lease offers (Q3 2025)")
+    st.subheader("Program B: Sales Strategy B: Promotional Pricing Analysis")
     c = st.columns(4)
     c[0].metric("Volume vs Q2 2025", f"{B['dv_simple']:+.1f}%")
     c[1].metric("ATP vs Q2 2025", f"{B['dp_simple']:+.1f}%")
