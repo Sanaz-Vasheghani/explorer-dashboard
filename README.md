@@ -45,7 +45,7 @@ This project is intended for educational and portfolio purposes only and does no
 
 3. **Streamlit Community Cloud** (free, public)
    - Go to https://share.streamlit.io, sign in with GitHub, New app.
-   - Pick the repo, branch `main`, main file `app.py`, Deploy.
+   - Select the repository, branch main, and set the main file path to explorer-dashboard/app.py, then click Deploy.
    - In App settings, Secrets, add:
      ```toml
      GDRIVE_FILE_ID = "paste_your_file_id_here"
