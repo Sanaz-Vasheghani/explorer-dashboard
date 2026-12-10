@@ -1,13 +1,40 @@
-# Ford Explorer Yield Management Dashboard
+# Automotive Yield Management & Pricing Analytics Dashboard
 
-Interactive Streamlit dashboard for the Yield Management interview business case: price
-elasticity estimation, evaluation of the two 2025 sales programs, competitive segmentation,
-and 2026 recommendations. All figures are computed live from the source workbook.
+An interactive, AI-enhanced analytics dashboard designed to support automotive pricing strategies, sales performance evaluation, competitive market analysis, and data-driven business decisions.
+
+The application combines statistical modeling, price elasticity estimation, sales program evaluation, competitive segmentation, and AI-powered insights to identify business opportunities and develop actionable strategic recommendations.
+
+## Key Features
+
+- Price elasticity estimation using six analytical models
+- Sales and promotional program effectiveness analysis
+- Competitive market segmentation
+- Monthly and quarterly performance analysis
+- Data-driven pricing and business recommendations
+- Interactive Streamlit dashboards with eight analytical tabs
+- AI-powered business insights using Claude
+- Automated data loading with fallback mechanisms
+
+## Technical Stack
+
+- Python
+- Streamlit
+- Statistical Modeling
+- Generative AI (Anthropic Claude)
+- Google Drive Integration
+- Data Visualization
+- Excel Data Processing
+
+## Data Disclaimer
+
+This project was developed as a demonstration of data science, pricing analytics, and business decision-making capabilities. The dataset used in this project is for illustrative purposes only and does not contain confidential or proprietary Ford Motor Company data.
+
+This project is intended for educational and portfolio purposes only and does not represent an official Ford Motor Company product or business solution.
 
 ## Deploy in 10 minutes
 
 1. **Google Drive**
-   - Upload `Data_Scientist_Interview_Business_Case.xlsx` to your Drive folder.
+   - Upload `Data_Scientist_automotive_Business_Case.xlsx` to your Drive folder.
    - Right click the file, Share, set **Anyone with the link: Viewer**.
    - Copy the link. The FILE_ID is the long string between `/d/` and `/view`
      (e.g. `https://drive.google.com/file/d/FILE_ID/view`).
@@ -38,7 +65,12 @@ If the Drive download ever fails, the app automatically falls back to the copy i
 - `data/fallback.xlsx` — bundled copy of the source workbook
 
 ## Run locally
-```
+
+```bash
+git clone https://github.com/Sanaz-Vasheghani/explorer-dashboard.git
+cd explorer-dashboard/explorer-dashboard
 pip install -r requirements.txt
 streamlit run app.py
+```
+
 ```
