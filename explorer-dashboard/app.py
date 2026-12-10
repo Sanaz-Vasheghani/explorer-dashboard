@@ -95,7 +95,7 @@ prog = program_metrics(quarterly, e_base)
 A, B = prog["A"], prog["B"]
 qw = quarterly.set_index("quarter")
 
-st.title("Ford Explorer Yield Management Dashboard")
+st.title("Automotive Yield Management & Pricing Analytics Dashboard")
 st.caption("Price elasticity and 2026 sales program assessment · Monthly ATP and volume, "
            "January 2024 to September 2025")
 
