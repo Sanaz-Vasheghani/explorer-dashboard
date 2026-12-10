@@ -1,4 +1,4 @@
-"""Ford Explorer Yield Management Dashboard."""
+""" Automotive Yield Management & Pricing Analytics Dashboard"""
 import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
